@@ -3,3 +3,4 @@ baris dependabot
 baris openhands
 baris claude
 baris openhands proper
+baris dependabot sesudah mailmap
